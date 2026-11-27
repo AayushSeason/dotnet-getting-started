@@ -40,3 +40,4 @@ heroku ps:wait
 heroku open
 ```
 Week 4 lab
+Second staging app test
