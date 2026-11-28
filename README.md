@@ -40,3 +40,4 @@ heroku ps:wait
 heroku open
 ```
 Week 4 lab
+Preboot deploy test
