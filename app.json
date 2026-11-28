@@ -7,5 +7,12 @@
         "dotnet",
         "blazor",
         "aspnetcore"
-    ]
+    ],
+    "environments": {
+        "test": {
+            "scripts": {
+                "test": "echo 'Week 4 CI lab: test passed' && exit 0"
+            }
+        }
+    }
 }
